@@ -9,6 +9,8 @@ Request Body:
 	"pinCode":"400615",
 	"date":"25-03-2022"
 }
+![image](https://user-images.githubusercontent.com/83866548/159125645-d30bd1c1-956e-4127-806b-22142d9650e6.png)
+
 
 Response Body:
 {
